@@ -1,0 +1,115 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: white;
+  text-align: center;
+}
+
+/* 🔥 Heading */
+h1 {
+  margin-top: 20px;
+  font-size: 32px;
+}
+
+/* 🔍 Search box */
+.search-box {
+  position: relative;
+  width: 320px;
+  margin: 20px auto;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+/* 🔥 Suggestions */
+#suggestions {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.95);
+  color: black;
+  width: 100%;
+  border-radius: 10px;
+  max-height: 200px;
+  overflow-y: auto;
+  backdrop-filter: blur(10px);
+}
+
+.suggest-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.suggest-item:hover {
+  background: #eee;
+}
+
+/* 🔥 Grid layout */
+#movies {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* 🔥 Glass Card */
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  border-radius: 15px;
+  padding: 15px;
+  transition: 0.4s;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* 🔥 Hover effect */
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+/* 🔥 Image */
+img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* 🔥 Text */
+.card h3 {
+  margin: 10px 0 5px;
+}
+
+.card p {
+  font-size: 13px;
+  color: #ddd;
+}
+
+/* 🔥 Status */
+#status {
+  margin: 10px;
+}
+
+/* 🔥 Responsive */
+@media (max-width: 600px) {
+  .search-box {
+    width: 90%;
+  }
+
+  img {
+    height: 240px;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
